@@ -209,17 +209,17 @@
 <div class="glass-panel rounded-2xl p-8 md:p-12 ai-glow">
 <div class="mb-10">
 <h2 class="font-headline-md text-headline-md text-on-surface light:text-gray-900 mb-2">Transmission Portal</h2>
-<p class="font-body-md text-body-md text-on-surface-variant light:text-gray-600">Fields marked with * are required for data validation.</p>
+<p class="font-body-md text-body-md text-on-surface-variant light:text-gray-600">All fields are optional. Add your email if you want a reply.</p>
 </div>
 <form id="feedback-form" class="space-y-6" novalidate>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-name">Full Name *</label>
-<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-name" name="name" placeholder="John Doe" required type="text" autocomplete="name">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-name">Full Name</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-name" name="name" placeholder="John Doe" type="text" autocomplete="name">
 </div>
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-email">Email *</label>
-<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-email" name="email" placeholder="you@company.com" required type="email" autocomplete="email">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-email">Email</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-email" name="email" placeholder="you@company.com" type="email" autocomplete="email">
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -228,13 +228,13 @@
 <input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-company" name="company" placeholder="Tech Dynamics" type="text" autocomplete="organization">
 </div>
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-role">Professional Role *</label>
-<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-role" name="role" placeholder="Technical Recruiter / Engineering Lead" required type="text" autocomplete="organization-title">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-role">Professional Role</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-role" name="role" placeholder="Technical Recruiter / Engineering Lead" type="text" autocomplete="organization-title">
 </div>
 </div>
 <div class="space-y-2">
-<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-message">Feedback Message *</label>
-<textarea class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-message" name="message" placeholder="Input parameters for analysis..." required rows="5"></textarea>
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-message">Feedback Message</label>
+<textarea class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-message" name="message" placeholder="Input parameters for analysis..." rows="5"></textarea>
 </div>
 <input class="hidden" name="botcheck" tabindex="-1" autocomplete="off" type="checkbox" style="display:none">
 <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
@@ -312,5 +312,5 @@
 
 <script src="assets/js/config.js?v=3"></script>
 <script src="assets/js/data.js?v=3"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/site.js?v=3"></script>
 </body></html>

@@ -198,7 +198,7 @@
 
       if (!form.checkValidity()) {
         form.reportValidity();
-        showStatus("Please fill in the required fields.", "error");
+        showStatus("Please check the email address or the fields.", "error");
         return;
       }
 
@@ -213,7 +213,7 @@
       if (!settings.accessKey) {
         var body = ["Name: " + data.name, "Email: " + data.email, "Company: " + data.company, "Role: " + data.role, "", data.message].join("\n");
         window.location.href =
-          "mailto:" + (SITE.email || "") + "?subject=" + encodeURIComponent("Portfolio feedback from " + data.name) + "&body=" + encodeURIComponent(body);
+          "mailto:" + (SITE.email || "") + "?subject=" + encodeURIComponent("Portfolio feedback from " + (data.name || "a visitor")) + "&body=" + encodeURIComponent(body);
         showStatus("The form service is not set up yet. Your email app will open with this message.", "error");
         return;
       }
@@ -226,16 +226,20 @@
       fetch(settings.endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: settings.accessKey,
-          subject: "Portfolio feedback from " + data.name,
-          from_name: data.name,
-          name: data.name,
-          email: data.email,
-          company: data.company,
-          role: data.role,
-          message: data.message
-        })
+        body: JSON.stringify(
+          Object.assign(
+            {
+              access_key: settings.accessKey,
+              subject: "Portfolio feedback from " + (data.name || "a visitor"),
+              from_name: data.name || "Portfolio visitor",
+              name: data.name,
+              company: data.company,
+              role: data.role,
+              message: data.message
+            },
+            data.email ? { email: data.email } : {}
+          )
+        )
       })
         .then(function (response) {
           return response.json().catch(function () {
@@ -245,8 +249,7 @@
         .then(function (result) {
           if (result && result.success) {
             form.reset();
-            showStatus("Feedback received. Thank you. I will reply to you soon.", "success");
-          } else {
+            showStatus("Feedback received. Thank you. I will reply to you soon.", "success");          } else {
             showStatus("The message did not send. Please try again, or email me directly.", "error");
           }
         })
