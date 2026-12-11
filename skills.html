@@ -1,0 +1,405 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Skills &amp; Intelligence | Anubhav.AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#18181b",
+                    "secondary-container": "#27272e",
+                    "on-error": "#450a0a",
+                    "tertiary-container": "#431407",
+                    "surface-container-low": "#141418",
+                    "surface-container": "#18181d",
+                    "on-primary-fixed-variant": "#9a3412",
+                    "primary": "#f97316",
+                    "surface-variant": "#2a2a32",
+                    "on-secondary": "#18181b",
+                    "secondary-fixed": "#f4f4f5",
+                    "outline": "#7a7a83",
+                    "outline-variant": "#27272e",
+                    "on-tertiary": "#09090b",
+                    "secondary-fixed-dim": "#d4d4d8",
+                    "on-secondary-container": "#f4f4f5",
+                    "primary-container": "#ea580c",
+                    "on-tertiary-fixed-variant": "#9a3412",
+                    "on-surface-variant": "#a1a1aa",
+                    "surface-bright": "#32323b",
+                    "surface-container-highest": "#2a2a32",
+                    "primary-fixed-dim": "#fdba74",
+                    "on-primary-container": "#fff7ed",
+                    "tertiary-fixed": "#ffedd5",
+                    "surface-dim": "#09090b",
+                    "inverse-surface": "#f4f4f5",
+                    "inverse-primary": "#ea580c",
+                    "surface": "#0f0f12",
+                    "on-surface": "#f4f4f5",
+                    "tertiary-fixed-dim": "#fb923c",
+                    "surface-container-lowest": "#09090b",
+                    "secondary": "#d4d4d8",
+                    "on-secondary-fixed": "#09090b",
+                    "on-primary-fixed": "#431407",
+                    "on-primary": "#09090b",
+                    "on-background": "#f4f4f5",
+                    "error": "#f87171",
+                    "surface-container-high": "#202026",
+                    "primary-fixed": "#ffedd5",
+                    "on-tertiary-container": "#fdba74",
+                    "on-error-container": "#fee2e2",
+                    "inverse-on-surface": "#18181d",
+                    "background": "#0f0f12",
+                    "surface-tint": "#f97316",
+                    "on-secondary-fixed-variant": "#3f3f46",
+                    "error-container": "#450a0a",
+                    "tertiary": "#fb923c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "unit": "4px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+<style>
+        body {
+            background-color: #0f0f12;
+            color: #f4f4f5;
+            font-family: 'Hanken Grotesk', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .light body {
+            background-color: #f9f9fc;
+            color: #1a1c20;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grid-bg {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px), 
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .scan-line {
+            display: none;
+        }
+        .glow-blue {
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+        }
+        .glow-text-primary {
+            text-shadow: none;
+        }
+    </style>
+<meta name="description" content="Portfolio of Anubhav Maurya, AI Data Engineer. Projects in data engineering, machine learning and cloud, plus internships and a feedback form.">
+<meta name="theme-color" content="#0f0f12">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar Navigation -->
+<header class="fixed top-0 w-full bg-surface/80 backdrop-blur-md border-b border-outline-variant z-50">
+<nav class="flex justify-between items-center px-margin-desktop h-16 w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary glow-text-primary">Anubhav.AI</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="index.html">Home</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="projects.html">Projects</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="skills.html">Skills</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="experience.html">Experience</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary border border-outline-variant hover:border-primary/50 bg-surface-container/60 px-3 py-1.5 rounded-lg transition-colors" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">terminal</span>
+<a class="bg-primary text-on-primary px-6 py-2 rounded font-label-sm text-label-sm font-bold hover:opacity-90 transition-opacity" href="feedback.html">Hire Me</a>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Hero Intelligence Monitor Section -->
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-24">
+<div class="lg:col-span-8 flex flex-col justify-center">
+<div class="flex items-center gap-4 mb-4">
+<span class="px-3 py-1 bg-tertiary/10 border border-tertiary/30 text-tertiary font-label-sm text-label-sm rounded-full" id="system-status">SYSTEM STATUS: OPTIMIZED</span>
+<div class="flex gap-1">
+<div class="w-1 h-4 bg-tertiary animate-pulse"></div>
+<div class="w-1 h-4 bg-tertiary/60 animate-pulse" style="animation-delay: 0.2s"></div>
+<div class="w-1 h-4 bg-tertiary/30 animate-pulse" style="animation-delay: 0.4s"></div>
+</div>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 leading-tight">
+                    Intelligence <br> <span class="text-primary glow-text-primary">Matrix &amp; Skillsets</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    A comprehensive overview of technical competencies across Data Engineering, AI/ML models, and secure Cloud Architectures. Leveraging analytical precision to drive electric innovation.
+                </p>
+</div>
+<div class="lg:col-span-4 flex justify-center items-center relative">
+<div class="relative p-8 bg-surface-container-low border border-outline-variant rounded-xl overflow-hidden group glow-blue">
+<div class="scan-line opacity-30"></div>
+<div class="absolute inset-0 grid-bg opacity-20"></div>
+<img alt="AI Assistant" class="w-48 h-48 object-contain relative z-10 drop-shadow-[0_0_16px_rgba(249,115,22,0.18)] animate-bounce" src="assets/img/skills-1.png" style="animation-duration: 4s">
+<div class="mt-6 text-center relative z-10">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest">Neural Infrastructure</span>
+<div class="flex justify-center items-center gap-2 mt-2">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-ping"></span>
+<span class="font-body-md text-body-md text-on-surface">Precision Core Active</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Intelligence Matrix - Bento Grid -->
+<section class="mb-24">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8 border-l-4 border-primary pl-4">Core Intelligence Areas</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Data Engineering -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-lg hover:border-primary transition-all group">
+<div class="w-12 h-12 bg-primary/10 flex items-center justify-center rounded mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">database</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Data Engineering</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Architecting robust ETL pipelines and data lakes using Python and Spark. Expert in data lifecycle management.</p>
+<div class="space-y-4">
+<div class="h-1.5 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[95%]"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Efficiency</span>
+<span class="text-primary font-bold">95%</span>
+</div>
+</div>
+</div>
+<!-- AI / Machine Learning -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-lg hover:border-tertiary transition-all group">
+<div class="w-12 h-12 bg-tertiary/10 flex items-center justify-center rounded mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">AI / ML Models</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Developing predictive models with TensorFlow and PyTorch. Focus on deep learning and neural architectures.</p>
+<div class="space-y-4">
+<div class="h-1.5 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[88%]"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Intelligence Rate</span>
+<span class="text-tertiary font-bold">88%</span>
+</div>
+</div>
+</div>
+<!-- Cloud Architecture -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-lg hover:border-secondary transition-all group">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center rounded mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary text-3xl">cloud</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Cloud &amp; Security</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Designing scalable AWS solutions with Zero Trust principles. Specializing in secure data analytics platforms.</p>
+<div class="space-y-4">
+<div class="h-1.5 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[92%]"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Uptime Precision</span>
+<span class="text-secondary font-bold">92%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Stack Grid -->
+<section class="mb-24 relative">
+<div class="absolute -right-20 top-0 w-96 h-96 bg-primary/5 rounded-full blur-[120px] -z-10"></div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8 border-l-4 border-primary pl-4">Technical Stack</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+<!-- Stack Items -->
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-primary transition-all shadow-sm">
+<span class="font-headline-md text-primary mb-2">Py</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">Python</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Expert</span>
+</div>
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-secondary transition-all shadow-sm">
+<span class="font-headline-md text-secondary mb-2">SQL</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">Databases</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Expert</span>
+</div>
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-tertiary transition-all shadow-sm">
+<span class="font-headline-md text-tertiary mb-2">AWS</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">Cloud Arch</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Advanced</span>
+</div>
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-error transition-all shadow-sm">
+<span class="font-headline-md text-error mb-2">TF</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">TensorFlow</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Practitioner</span>
+</div>
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-primary transition-all shadow-sm">
+<span class="font-headline-md text-primary mb-2">PT</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">PyTorch</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Practitioner</span>
+</div>
+<div class="p-4 bg-surface-container-lowest border border-outline-variant rounded flex flex-col items-center text-center hover:bg-surface-container-low hover:border-tertiary transition-all shadow-sm">
+<span class="font-headline-md text-tertiary mb-2">SP</span>
+<span class="font-label-sm text-label-sm text-on-surface mb-1">Apache Spark</span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Advanced</span>
+</div>
+</div>
+</section>
+<!-- Certification Ledger -->
+<section class="mb-24">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8 border-l-4 border-tertiary pl-4">Certification Ledger</h2>
+<div class="flex flex-col gap-4">
+<!-- Cert 1 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest border border-outline-variant hover:border-tertiary transition-all group">
+<div class="flex items-center gap-6">
+<div class="p-3 bg-tertiary/10 rounded-full group-hover:bg-tertiary/20 transition-colors">
+<span class="material-symbols-outlined text-tertiary">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Zero Trust Certified Associate (ZTCA)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Cybersecurity Infrastructure &amp; Identity Management</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center gap-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">ISSUED: 2024</span>
+<button class="px-4 py-2 border border-outline-variant text-on-surface font-label-sm text-label-sm hover:bg-surface-container-low hover:text-tertiary hover:border-tertiary transition-all rounded">View Credential</button>
+</div>
+</div>
+<!-- Cert 2 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest border border-outline-variant hover:border-primary transition-all group">
+<div class="flex items-center gap-6">
+<div class="p-3 bg-primary/10 rounded-full group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Fundamentals of Cybersecurity</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Digital Forensics &amp; Risk Mitigation Strategies</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center gap-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">ISSUED: 2023</span>
+<button class="px-4 py-2 border border-outline-variant text-on-surface font-label-sm text-label-sm hover:bg-surface-container-low hover:text-primary hover:border-primary transition-all rounded">View Credential</button>
+</div>
+</div>
+<!-- Cert 3 -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-6 bg-surface-container-lowest border border-outline-variant hover:border-secondary transition-all group">
+<div class="flex items-center gap-6">
+<div class="p-3 bg-secondary/10 rounded-full group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary">analytics</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Deloitte Australia Data Analytics</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Advanced Business Insights &amp; Technical Reporting</p>
+</div>
+</div>
+<div class="mt-4 md:mt-0 flex items-center gap-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">ISSUED: 2023</span>
+<button class="px-4 py-2 border border-outline-variant text-on-surface font-label-sm text-label-sm hover:bg-surface-container-low hover:text-secondary hover:border-secondary transition-all rounded">View Credential</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Vitals Monitor -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="p-8 bg-surface-container-high border border-outline-variant rounded-xl overflow-hidden relative glow-blue">
+<div class="absolute inset-0 grid-bg opacity-40"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-2 relative z-10">
+<span class="material-symbols-outlined text-tertiary">monitoring</span>
+                    Technical Vitals
+                </h3>
+<div class="space-y-6 relative z-10">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-body-md text-on-surface">Data Analysis Accuracy</span>
+<span class="text-tertiary font-bold glow-text-primary">98.2%</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full">
+<div class="h-full bg-gradient-to-r from-tertiary to-primary w-[98%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-body-md text-on-surface">ETL Latency Optimization</span>
+<span class="text-tertiary font-bold">0.4ms</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full">
+<div class="h-full bg-gradient-to-r from-tertiary to-primary w-[92%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-body-md text-on-surface">Model Convergence Speed</span>
+<span class="text-tertiary font-bold">Fast</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full">
+<div class="h-full bg-gradient-to-r from-tertiary to-primary w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="p-8 bg-surface-container-high border border-outline-variant rounded-xl flex flex-col justify-center items-center text-center shadow-lg transition-shadow">
+<div class="relative w-48 h-48 mb-6">
+<svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+<circle class="text-surface-variant" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-primary" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-dasharray="282.7" stroke-dashoffset="28" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-display-lg-mobile text-primary glow-text-primary">90%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SYNERGY</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Cross-Domain Integration</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Fluid synchronization between Data Pipelines and AI Inference engines.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center py-8 px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface mb-4 md:mb-0 glow-text-primary">Anubhav.AI</div>
+<div class="flex gap-8 mb-4 md:mb-0">
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-all" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-all" href="https://github.com/MauryaAnubhav" target="_blank" rel="noopener">GitHub</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-all" href="feedback.html">System Status</a>
+</div>
+<p class="text-on-surface-variant font-label-sm text-label-sm">© 2024 Anubhav Maurya. All systems operational.</p>
+</div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-low/95 backdrop-blur-lg border-t border-outline-variant/40 flex justify-around items-center h-16 z-50"><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="index.html"><span class="material-symbols-outlined">home</span><span class="text-[10px] font-bold uppercase">Home</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="projects.html"><span class="material-symbols-outlined">terminal</span><span class="text-[10px] font-bold uppercase">Projects</span></a><a class="flex flex-col items-center gap-1 text-primary" href="skills.html"><span class="material-symbols-outlined">database</span><span class="text-[10px] font-bold uppercase">Skills</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="experience.html"><span class="material-symbols-outlined">work</span><span class="text-[10px] font-bold uppercase">Exp</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="feedback.html"><span class="material-symbols-outlined">mail</span><span class="text-[10px] font-bold uppercase">Feedback</span></a></nav>
+</body></html>

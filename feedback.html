@@ -1,0 +1,316 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Anubhav Maurya | HR Feedback Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#18181b",
+                      "secondary-container": "#27272e",
+                      "on-error": "#450a0a",
+                      "tertiary-container": "#431407",
+                      "surface-container-low": "#141418",
+                      "surface-container": "#18181d",
+                      "on-primary-fixed-variant": "#9a3412",
+                      "primary": "#f97316",
+                      "surface-variant": "#2a2a32",
+                      "on-secondary": "#18181b",
+                      "secondary-fixed": "#f4f4f5",
+                      "outline": "#7a7a83",
+                      "outline-variant": "#27272e",
+                      "on-tertiary": "#09090b",
+                      "secondary-fixed-dim": "#d4d4d8",
+                      "on-secondary-container": "#f4f4f5",
+                      "primary-container": "#ea580c",
+                      "on-tertiary-fixed-variant": "#9a3412",
+                      "on-surface-variant": "#a1a1aa",
+                      "surface-bright": "#32323b",
+                      "surface-container-highest": "#2a2a32",
+                      "primary-fixed-dim": "#fdba74",
+                      "on-primary-container": "#fff7ed",
+                      "tertiary-fixed": "#ffedd5",
+                      "surface-dim": "#09090b",
+                      "inverse-surface": "#f4f4f5",
+                      "inverse-primary": "#ea580c",
+                      "surface": "#0f0f12",
+                      "on-surface": "#f4f4f5",
+                      "tertiary-fixed-dim": "#fb923c",
+                      "surface-container-lowest": "#09090b",
+                      "secondary": "#d4d4d8",
+                      "on-secondary-fixed": "#09090b",
+                      "on-primary-fixed": "#431407",
+                      "on-primary": "#09090b",
+                      "on-background": "#f4f4f5",
+                      "error": "#f87171",
+                      "surface-container-high": "#202026",
+                      "primary-fixed": "#ffedd5",
+                      "on-tertiary-container": "#fdba74",
+                      "on-error-container": "#fee2e2",
+                      "inverse-on-surface": "#18181d",
+                      "background": "#0f0f12",
+                      "surface-tint": "#f97316",
+                      "on-secondary-fixed-variant": "#3f3f46",
+                      "error-container": "#450a0a",
+                      "tertiary": "#fb923c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "unit": "4px",
+                      "container-max": "1280px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Hanken Grotesk"],
+                      "display-lg": ["Hanken Grotesk"],
+                      "display-lg-mobile": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+<style>
+        body {
+            background-color: #0f0f12; /* Obsidian Black */
+            color: #f4f4f5;
+            font-family: 'Hanken Grotesk', sans-serif;
+            overflow-x: hidden;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .light body {
+            background-color: #f8f9fc;
+            color: #1a1c20;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(24, 24, 29, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .light .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(139, 144, 160, 0.2);
+        }
+        .ai-glow {
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+        }
+        .animated-gradient {
+            background: linear-gradient(270deg, #18181d, #431407, #27272e);
+            background-size: 600% 600%;
+            animation: gradient-animation 12s ease infinite;
+        }
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .tech-field {
+            background-color: rgba(24, 24, 29, 0.85);
+            border: 1px solid rgba(63, 63, 70, 0.7);
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .tech-field:focus {
+            background-color: rgba(32, 32, 38, 0.95);
+            border-color: #f97316;
+            box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.12);
+        }
+    </style>
+<meta name="description" content="Portfolio of Anubhav Maurya, AI Data Engineer. Projects in data engineering, machine learning and cloud, plus internships and a feedback form.">
+<meta name="theme-color" content="#0f0f12">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full h-16 fixed top-0 z-50 bg-surface/80 light:bg-white/80 backdrop-blur-md border-b border-outline-variant">
+<div class="font-display-lg text-xl md:text-2xl font-bold text-on-surface light:text-gray-900">Anubhav Maurya</div>
+<nav class="hidden md:flex gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="skills.html">Skills</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="experience.html">Experience</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant hover:text-primary border border-outline-variant hover:border-primary/50 bg-surface-container/60 px-3 py-1.5 rounded-lg transition-colors" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<span class="hidden md:inline-block font-label-sm text-label-sm text-tertiary light:text-blue-600 px-3 py-1 bg-tertiary/10 light:bg-blue-50 rounded-full border border-tertiary/20 light:border-blue-100">SYSTEM_ONLINE: V2.4.0</span>
+<a class="font-body-md text-body-md text-on-primary light:text-white bg-primary light:bg-blue-600 px-6 py-2 rounded-lg hover:scale-95 transition-transform duration-100" href="feedback.html">Quick Feedback</a>
+</div>
+</header>
+<main class="pt-24 md:pt-32 pb-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Branding & Info -->
+<div class="lg:col-span-5 flex flex-col space-y-10">
+<div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface light:text-gray-900 mb-6 leading-tight">
+                        Let&#39;s Sync <span class="text-primary light:text-blue-600">Parameters.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant light:text-gray-600 max-w-md">
+                        Constructive feedback drives innovation. We read every piece of input to refine our data engineering pipelines and AI models.
+                    </p>
+</div>
+<!-- AI Character Section - Robot Digital Twin -->
+<div class="relative w-full max-w-sm group">
+<div class="absolute inset-0 animated-gradient blur-3xl opacity-10 group-hover:opacity-20 transition-opacity"></div>
+<div class="relative glass-panel rounded-2xl p-6 flex flex-col items-center bg-surface-container-low/50">
+<div class="w-full aspect-square bg-black rounded-xl overflow-hidden mb-6 flex items-center justify-center border border-outline-variant/30">
+<img alt="AI Robot Twin" class="w-2/3 h-auto drop-shadow-[0_0_20px_rgba(249,115,22,0.18)]" src="assets/img/feedback-1.png">
+</div>
+<div class="flex items-center gap-3 bg-surface-container-highest light:bg-gray-100 px-4 py-2 rounded-full border border-outline-variant light:border-gray-200">
+<span class="flex h-3 w-3 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary light:bg-blue-500 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-tertiary light:bg-blue-500"></span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface light:text-gray-700">Status: Ready to Process</span>
+</div>
+</div>
+</div>
+<!-- Stats Cards: Service Uptime Metrics -->
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-panel p-6 rounded-xl border-l-4 border-primary light:border-blue-600">
+<span class="font-label-sm text-label-sm text-primary light:text-blue-600 uppercase block mb-2">Service Availability</span>
+<div class="font-headline-md text-headline-md text-on-surface light:text-gray-900">24/7 Uptime</div>
+</div>
+<div class="glass-panel p-6 rounded-xl border-l-4 border-tertiary light:border-teal-600">
+<span class="font-label-sm text-label-sm text-tertiary light:text-teal-600 uppercase block mb-2">Sync Latency</span>
+<div class="font-headline-md text-headline-md text-on-surface light:text-gray-900">&lt;1h Response</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Feedback Form -->
+<div class="lg:col-span-7">
+<div class="glass-panel rounded-2xl p-8 md:p-12 ai-glow">
+<div class="mb-10">
+<h2 class="font-headline-md text-headline-md text-on-surface light:text-gray-900 mb-2">Transmission Portal</h2>
+<p class="font-body-md text-body-md text-on-surface-variant light:text-gray-600">Fields marked with * are required for data validation.</p>
+</div>
+<form id="feedback-form" class="space-y-6" novalidate>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-name">Full Name *</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-name" name="name" placeholder="John Doe" required type="text" autocomplete="name">
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-email">Email *</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-email" name="email" placeholder="you@company.com" required type="email" autocomplete="email">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-company">Company</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-company" name="company" placeholder="Tech Dynamics" type="text" autocomplete="organization">
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-role">Professional Role *</label>
+<input class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-role" name="role" placeholder="Technical Recruiter / Engineering Lead" required type="text" autocomplete="organization-title">
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 ml-1" for="ff-message">Feedback Message *</label>
+<textarea class="w-full tech-field rounded-lg px-4 py-3 focus:outline-none text-on-surface light:text-gray-900 light:bg-white light:border-gray-200" id="ff-message" name="message" placeholder="Input parameters for analysis..." required rows="5"></textarea>
+</div>
+<input class="hidden" name="botcheck" tabindex="-1" autocomplete="off" type="checkbox" style="display:none">
+<div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+<button class="w-full bg-primary light:bg-blue-600 text-on-primary light:text-white font-headline-md text-headline-md py-4 rounded-xl hover:bg-primary-container light:hover:bg-blue-700 transition-all hover:shadow-[0_0_20px_rgba(249,115,22,0.2)] active:scale-[0.98]" type="submit">
+                            TRANSMIT FEEDBACK
+                        </button>
+</form>
+<!-- Contact Footer within Card -->
+<div class="mt-12 pt-8 border-t border-outline-variant light:border-gray-200">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex items-center gap-3 group">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest light:bg-gray-100 flex items-center justify-center text-primary light:text-blue-600 group-hover:bg-primary light:group-hover:bg-blue-600 group-hover:text-on-primary light:group-hover:text-white transition-all">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500">Email</span>
+<a class="font-body-md text-body-md text-on-surface light:text-gray-900 hover:text-primary light:hover:text-blue-600 transition-colors" href="mailto:anubhavmau31@gmail.com">anubhavmau31@gmail.com</a>
+</div>
+</div>
+<div class="flex items-center gap-3 group">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest light:bg-gray-100 flex items-center justify-center text-secondary light:text-purple-600 group-hover:bg-secondary light:group-hover:bg-purple-600 group-hover:text-on-secondary light:group-hover:text-white transition-all">
+<span class="material-symbols-outlined">link</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500">LinkedIn</span>
+<a class="font-body-md text-body-md text-on-surface light:text-gray-900 hover:text-secondary light:hover:text-purple-600 transition-colors" href="https://www.linkedin.com/in/anubhav-maurya-091962278" target="_blank" rel="noopener">anubhav-maurya</a>
+</div>
+</div>
+<div class="flex items-center gap-3 group">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest light:bg-gray-100 flex items-center justify-center text-tertiary light:text-teal-600 group-hover:bg-tertiary light:group-hover:bg-teal-600 group-hover:text-on-tertiary light:group-hover:text-white transition-all">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500">Global Access</span>
+<span class="font-body-md text-body-md text-on-surface light:text-gray-900">Remote Deployment</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-gutter px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center border-t border-outline-variant light:border-gray-200 bg-surface-container-lowest light:bg-gray-50">
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant light:text-gray-500 mb-4 md:mb-0">
+            © 2024 ANUBHAV MAURYA | AI DATA COMMAND
+        </div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 hover:text-primary light:hover:text-blue-600 transition-colors hover:underline" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 hover:text-primary light:hover:text-blue-600 transition-colors hover:underline" href="https://github.com/MauryaAnubhav" target="_blank" rel="noopener">GitHub</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 hover:text-primary light:hover:text-blue-600 transition-colors hover:underline" href="feedback.html">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant light:text-gray-500 hover:text-primary light:hover:text-blue-600 transition-colors hover:underline" href="feedback.html">System Status</a>
+</div>
+</footer>
+<!-- SideNavBar (Mobile Bottom) -->
+<div class="md:hidden fixed bottom-0 left-0 w-full h-16 bg-surface-container light:bg-white border-t border-outline-variant light:border-gray-200 flex justify-around items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary light:text-blue-600" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant light:text-gray-500" href="projects.html">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-sm text-[10px]">Projects</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant light:text-gray-500" href="skills.html">
+<span class="material-symbols-outlined">database</span>
+<span class="font-label-sm text-[10px]">Skills</span>
+</a>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant light:text-gray-500">
+<span class="material-symbols-outlined">work</span>
+<span class="font-label-sm text-[10px]">Exp</span>
+</button>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body></html>

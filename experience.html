@@ -1,0 +1,400 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Experience | Anubhav Maurya Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error-container": "#450a0a",
+                "inverse-surface": "#f4f4f5",
+                "primary-fixed-dim": "#fdba74",
+                "on-tertiary": "#09090b",
+                "on-error": "#450a0a",
+                "on-primary-container": "#fff7ed",
+                "on-primary-fixed-variant": "#9a3412",
+                "outline": "#7a7a83",
+                "on-surface": "#f4f4f5",
+                "tertiary-container": "#431407",
+                "error": "#f87171",
+                "surface-bright": "#32323b",
+                "surface-container-high": "#202026",
+                "on-primary-fixed": "#431407",
+                "on-primary": "#09090b",
+                "inverse-primary": "#ea580c",
+                "on-tertiary-fixed-variant": "#9a3412",
+                "on-tertiary-fixed": "#18181b",
+                "primary-container": "#ea580c",
+                "surface-tint": "#f97316",
+                "on-secondary-fixed-variant": "#3f3f46",
+                "surface-dim": "#09090b",
+                "surface-container": "#18181d",
+                "on-tertiary-container": "#fdba74",
+                "outline-variant": "#27272e",
+                "primary": "#f97316",
+                "on-background": "#f4f4f5",
+                "tertiary": "#fb923c",
+                "surface-container-highest": "#2a2a32",
+                "secondary-fixed": "#f4f4f5",
+                "secondary-container": "#27272e",
+                "surface-variant": "#2a2a32",
+                "on-secondary-fixed": "#09090b",
+                "secondary-fixed-dim": "#d4d4d8",
+                "on-error-container": "#fee2e2",
+                "inverse-on-surface": "#18181d",
+                "surface-container-lowest": "#09090b",
+                "surface-container-low": "#141418",
+                "tertiary-fixed": "#ffedd5",
+                "secondary": "#d4d4d8",
+                "on-surface-variant": "#a1a1aa",
+                "on-secondary-container": "#f4f4f5",
+                "surface": "#0f0f12",
+                "tertiary-fixed-dim": "#fb923c",
+                "background": "#0f0f12",
+                "primary-fixed": "#ffedd5",
+                "on-secondary": "#18181b",
+                "acc-purple": "#a1a1aa",
+                "acc-blue": "#fb923c"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "lg": "1.5rem",
+                "base": "4px",
+                "xl": "2rem",
+                "gutter": "1.5rem",
+                "sm": "0.5rem",
+                "md": "1rem",
+                "xs": "0.25rem",
+                "margin-mobile": "1rem",
+                "margin-desktop": "2.5rem",
+                "container-max": "1280px"
+        },
+        "fontFamily": {
+                "headline-md": ["Hanken Grotesk"],
+                "headline-lg": ["Hanken Grotesk"],
+                "label-md": ["Hanken Grotesk"],
+                "headline-lg-mobile": ["Hanken Grotesk"],
+                "body-md": ["Hanken Grotesk"],
+                "code-sm": ["JetBrains Mono"],
+                "body-lg": ["Hanken Grotesk"],
+                "display-lg": ["Hanken Grotesk"],
+                "display-lg-mobile": ["Hanken Grotesk"]
+        },
+        "fontSize": {
+                "headline-md": ["20px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "body-md": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                "code-sm": ["12px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                "body-lg": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+        }
+      },
+    },
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+<style>
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .grid-bg {
+            background-image: linear-gradient(var(--grid-color, #18181d) 1px, transparent 1px), linear-gradient(90deg, var(--grid-color, #18181d) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .dark .grid-bg {
+            --grid-color: rgba(255, 255, 255, 0.025);
+            background-color: #0f0f12;
+        }
+        .pipeline-line {
+            background: linear-gradient(to bottom, #3f3f46, #f97316, #71717a, #3f3f46);
+            background-size: 100% 300%;
+            animation: flow 15s linear infinite;
+        }
+        @keyframes flow {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 0% 100%; }
+        }
+        .node-pulse {
+            animation: pulse-glow 4s infinite ease-in-out;
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.3); }
+            50% { box-shadow: 0 0 14px 4px rgba(249, 115, 22, 0.12); }
+        }
+        .terminal-card {
+            background: rgba(20, 20, 24, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .terminal-card:hover {
+            background: rgba(28, 28, 34, 0.95);
+            border-color: rgba(249, 115, 22, 0.45);
+            transform: translateY(-4px);
+        }
+        .dark-toggle-icon { display: none; }
+        .dark .dark-toggle-icon { display: block; }
+        .dark .light-toggle-icon { display: none; }
+    </style>
+<meta name="description" content="Portfolio of Anubhav Maurya, AI Data Engineer. Projects in data engineering, machine learning and cloud, plus internships and a feedback form.">
+<meta name="theme-color" content="#0f0f12">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface text-on-surface transition-colors duration-300 overflow-x-hidden font-body-md dark">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full bg-surface/80 backdrop-blur-md flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 z-50 border-b border-outline-variant/30">
+<div class="font-headline-md text-headline-md font-bold text-primary">Anubhav.AI</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="skills.html">Skills</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="experience.html">Experience</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold text-on-surface-variant hover:text-primary border border-outline-variant hover:border-primary/50 bg-surface-container/60 px-3 py-1.5 rounded-lg transition-colors" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="bg-primary text-on-primary px-4 md:px-6 py-2 rounded-lg font-body-md transition-transform active:scale-95 hover:opacity-90" href="feedback.html">Quick Feedback</a>
+</div>
+</header>
+<!-- SideNavBar (Desktop Only) -->
+<aside class="hidden md:flex flex-col h-[1024px] w-64 fixed left-0 top-0 bg-surface-container-lowest border-r border-outline-variant/30 p-gutter z-40 pt-24 transition-colors" data-stitch-vh="h-[1024px]===h-screen">
+<div class="flex flex-col gap-1 mb-8">
+<h2 class="font-headline-md text-primary text-headline-md">Anubhav Maurya</h2>
+<p class="text-[10px] text-on-surface-variant opacity-70 uppercase tracking-widest">Data Architect</p>
+</div>
+<nav class="flex flex-col gap-2 grow">
+<a class="flex items-center gap-3 p-3 font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant rounded-lg transition-all" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: &#34;FILL&#34; 0;">dashboard</span> Dashboard
+            </a>
+<a class="flex items-center gap-3 p-3 font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant rounded-lg transition-all" href="projects.html">
+<span class="material-symbols-outlined" style="font-variation-settings: &#34;FILL&#34; 0;">neurology</span> Models
+            </a>
+<a class="flex items-center gap-3 p-3 font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant rounded-lg transition-all" href="skills.html">
+<span class="material-symbols-outlined" style="font-variation-settings: &#34;FILL&#34; 0;">database</span> Datasets
+            </a>
+<a class="flex items-center gap-3 p-3 font-label-md text-label-md text-primary font-bold bg-primary/10 rounded-lg" href="experience.html">
+<span class="material-symbols-outlined" style="font-variation-settings: &#34;FILL&#34; 1;">terminal</span> Experience
+            </a>
+</nav>
+<div class="mt-auto flex flex-col gap-2 pt-6 border-t border-outline-variant/10">
+<div class="text-[10px] text-acc-blue mb-2 font-bold uppercase tracking-tighter animate-pulse">System Status: Active</div>
+<a class="flex items-center gap-3 p-2 font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant rounded" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: &#34;FILL&#34; 0;">settings</span> Settings
+            </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-32 pb-24 px-margin-mobile md:px-margin-desktop grid-bg min-h-[1024px] transition-colors" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="max-w-container-max mx-auto relative">
+<!-- Hero Title -->
+<div class="mb-16 md:mb-24">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-2 font-bold text-on-surface">Professional Trajectory</h1>
+<div class="flex items-center gap-3">
+<span class="h-[2px] w-12 bg-primary"></span>
+<p class="text-[10px] tracking-[0.2em] uppercase text-secondary">DECISION_LOG // CAREER_PIPELINE</p>
+</div>
+</div>
+<!-- Pipeline Layout -->
+<div class="relative flex flex-col gap-16">
+<!-- Vertical Pipeline Line -->
+<div class="absolute left-6 md:left-1/2 top-0 bottom-0 w-[1px] md:-translate-x-1/2 pipeline-line opacity-10"></div>
+<!-- Exp 1 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="md:w-[45%] order-2 md:order-1">
+<div class="terminal-card p-6 rounded-lg relative overflow-hidden group shadow-xl border-l-4 border-l-primary transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute top-0 right-0 p-2 bg-primary/10 rounded-bl-lg text-[10px] text-primary font-bold border-b border-l border-primary/20">NODE_01</div>
+<h3 class="font-headline-md text-on-surface">Founder — Uni.Verse</h3>
+<p class="text-[10px] text-primary mb-4 uppercase tracking-wider font-bold">Jan 2026 – Present // Noida</p>
+<p class="font-body-md text-on-surface-variant mb-6">Building a student-focused initiative; exploring AI/Data solutions for the next generation of learners.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant/30 rounded-full text-[10px] font-bold text-on-surface-variant">STRATEGY</span>
+<span class="px-3 py-1 bg-surface-container-high border border-outline-variant/30 rounded-full text-[10px] font-bold text-on-surface-variant">AI ARCHITECTURE</span>
+</div>
+</div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-4 h-4 bg-primary rounded-full z-10 node-pulse border-2 border-surface-dim order-1 md:order-2 shadow-[0_0_12px_rgba(249,115,22,0.35)]"></div>
+<div class="hidden md:flex md:w-[45%] order-3 text-right justify-end">
+<span class="text-display-lg text-on-surface font-bold tracking-tighter select-none opacity-5">PRESENT</span>
+</div>
+</div>
+<!-- Exp 2 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="hidden md:flex md:w-[45%] text-left">
+<span class="text-display-lg text-on-surface font-bold tracking-tighter select-none opacity-5">AI_DATA</span>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-acc-blue rounded-full z-10 border-2 border-surface-dim shadow-[0_0_8px_rgba(249,115,22,0.2)]"></div>
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg relative shadow-xl border-l-4 border-l-acc-blue transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute top-0 right-0 p-2 bg-acc-blue/10 rounded-bl-lg text-[10px] text-acc-blue font-bold border-b border-l border-acc-blue/20">NODE_02</div>
+<h3 class="font-headline-md text-on-surface">Data Annotator — Innodata Inc.</h3>
+<p class="text-[10px] text-acc-blue mb-4 uppercase tracking-wider font-bold">Nov 2025 – Present</p>
+<p class="font-body-md text-on-surface-variant mb-6">AI data annotation and labeling for dataset preparation, ensuring high-fidelity training data for large-scale models.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-acc-blue/10 border border-acc-blue/30 rounded-full text-[10px] font-bold text-acc-blue">ANNOTATION</span>
+<span class="px-3 py-1 bg-acc-blue/10 border border-acc-blue/30 rounded-full text-[10px] font-bold text-acc-blue">QUALITY CONTROL</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Exp 3 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl border-l-4 border-l-acc-purple transition-all duration-1000 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-on-surface">Industrial AI Intern — Plumule Research LLP</h3>
+<p class="text-[10px] text-acc-purple mb-4 uppercase tracking-wider font-bold">Aug 2025 – Feb 2026 // Durgapur</p>
+<p class="font-body-md text-on-surface-variant mb-6">Developed end-to-end ML models for industrial apps; expert-level feature engineering and data preprocessing for predictive maintenance.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-acc-purple/10 border border-acc-purple/30 rounded-full text-[10px] font-bold text-acc-purple">MACHINE LEARNING</span>
+<span class="px-3 py-1 bg-acc-purple/10 border border-acc-purple/30 rounded-full text-[10px] font-bold text-acc-purple">PYTHON</span>
+</div>
+</div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-acc-purple rounded-full z-10 border-2 border-surface-dim"></div>
+<div class="hidden md:block md:w-[45%] text-right">
+<div class="inline-block px-4 py-2 bg-acc-purple/10 rounded border border-acc-purple/30 text-acc-purple font-bold text-[10px] tracking-widest animate-pulse">PREDICTIVE_ACTIVE</div>
+</div>
+</div>
+<!-- Exp 4 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="hidden md:flex md:w-[45%] text-left items-center gap-4">
+<div class="h-10 w-10 rounded border border-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-xl">cloud_sync</span>
+</div>
+<div class="h-10 w-10 rounded border border-outline-variant/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/40 text-xl">database</span>
+</div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-secondary rounded-full z-10 border-2 border-surface-dim"></div>
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl transition-all duration-1000 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-on-surface">Data Engineering Intern — EduSkills Foundation</h3>
+<p class="text-[10px] text-secondary mb-4 uppercase tracking-wider font-bold">Oct 2025 – Dec 2025</p>
+<p class="font-body-md text-on-surface-variant mb-6">Architected AWS cloud-based data solutions; built robust ingestion and processing workflows for enterprise scale.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary/10 border border-secondary/30 rounded-full text-[10px] font-bold text-secondary">AWS</span>
+<span class="px-3 py-1 bg-secondary/10 border border-secondary/30 rounded-full text-[10px] font-bold text-secondary">ETL</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Exp 5 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl border-l-4 border-l-acc-blue transition-all duration-1000 opacity-100 translate-y-0">
+<div class="mb-4 inline-flex items-center gap-2 px-3 py-1 bg-acc-blue/10 text-acc-blue border border-acc-blue/30 rounded-full font-bold text-[10px]">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> 30% Engagement Boost
+                            </div>
+<h3 class="font-headline-md text-on-surface">Data Analyst Intern — KaroStartup</h3>
+<p class="text-[10px] text-acc-blue mb-4 uppercase tracking-wider font-bold">Feb 2025 – Aug 2025 // Noida</p>
+<p class="font-body-md text-on-surface-variant mb-6">Improved engagement by 30% via data-driven insights; automated Google Sheets/Excel reporting for real-time tracking.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-acc-blue/10 border border-acc-blue/30 rounded-full text-[10px] font-bold text-acc-blue">GOOGLE SHEETS</span>
+<span class="px-3 py-1 bg-acc-blue/10 border border-acc-blue/30 rounded-full text-[10px] font-bold text-acc-blue">VISUALIZATION</span>
+</div>
+</div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-acc-blue rounded-full z-10 border-2 border-surface-dim shadow-[0_0_8px_rgba(249,115,22,0.2)]"></div>
+<div class="hidden md:flex md:w-[45%] text-right justify-end">
+<span class="text-display-lg text-on-surface font-bold tracking-tighter select-none opacity-5">GROWTH</span>
+</div>
+</div>
+<!-- Exp 6 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="hidden md:block md:w-[45%] text-left">
+<div class="p-4 border border-outline-variant/10 rounded bg-surface-container-highest/10 font-mono text-[10px] text-primary/40 leading-relaxed shadow-inner">
+                            &gt; RESEARCH_INIT: TRUE<br>
+                            &gt; CONTENT_GEN: OPTIMIZED<br>
+                            &gt; TOOLS_SCAN: COMPLETE
+                        </div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-primary rounded-full z-10 border-2 border-surface-dim"></div>
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl border-l-4 border-l-primary/30 transition-all duration-1000 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-on-surface">AI Intern — GAOTek Inc.</h3>
+<p class="text-[10px] text-primary mb-4 uppercase tracking-wider font-bold">Jul 2024 – Oct 2024</p>
+<p class="font-body-md text-on-surface-variant mb-6">Researched emerging AI tools; created technical content and documentation for cross-functional developer teams.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary/10 border border-primary/30 rounded-full text-[10px] font-bold text-primary">RESEARCH</span>
+<span class="px-3 py-1 bg-primary/10 border border-primary/30 rounded-full text-[10px] font-bold text-primary">DOCUMENTATION</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Exp 7 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl transition-all duration-1000 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-on-surface">Summer Intern — Bharat Coking Coal Limited</h3>
+<p class="text-[10px] text-secondary mb-4 uppercase tracking-wider font-bold">Jul 2024 // Dhanbad</p>
+<p class="font-body-md text-on-surface-variant mb-6">Analyzed complex mining operational data using Python; identified bottleneck nodes in the logistics pipeline.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary/10 border border-secondary/30 rounded-full text-[10px] font-bold text-secondary">PYTHON</span>
+<span class="px-3 py-1 bg-secondary/10 border border-secondary/30 rounded-full text-[10px] font-bold text-secondary">LOGISTICS</span>
+</div>
+</div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-secondary rounded-full z-10 border-2 border-surface-dim"></div>
+<div class="hidden md:flex md:w-[45%] text-right justify-end">
+<span class="material-symbols-outlined text-[48px] text-on-surface opacity-5">precision_manufacturing</span>
+</div>
+</div>
+<!-- Exp 8 -->
+<div class="relative flex flex-col md:flex-row items-start md:items-center justify-between group">
+<div class="hidden md:flex md:w-[45%] text-left flex-col gap-2">
+<div class="h-[1px] w-32 bg-error/10 rounded"></div>
+<div class="h-[1px] w-24 bg-error/10 rounded"></div>
+<div class="h-[1px] w-40 bg-error/10 rounded"></div>
+</div>
+<div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 bg-error rounded-full z-10 border-2 border-surface-dim shadow-[0_0_10px_rgba(255,180,171,0.2)]"></div>
+<div class="md:w-[45%] ml-12 md:ml-0">
+<div class="terminal-card p-6 rounded-lg shadow-xl border-l-4 border-l-error/40 transition-all duration-1000 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-on-surface">Cloud Security Intern — EduSkills Foundation</h3>
+<p class="text-[10px] text-error mb-4 uppercase tracking-wider font-bold">Apr 2024 – Jun 2024</p>
+<p class="font-body-md text-on-surface-variant mb-6">Explored Zero Trust fundamentals and Zscaler-based security concepts; developed awareness of network-layer defense protocols.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-error/10 border border-error/30 rounded-full text-[10px] font-bold text-error">CYBER SECURITY</span>
+<span class="px-3 py-1 bg-error/10 border border-error/30 rounded-full text-[10px] font-bold text-error">ZERO TRUST</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Termination -->
+<div class="mt-32 flex flex-col items-center opacity-40">
+<div class="w-[1px] h-32 bg-gradient-to-b from-primary to-transparent"></div>
+<div class="text-[10px] tracking-[0.5em] text-outline mt-4 font-bold">END_OF_PIPELINE</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="md:ml-64 bg-surface-container-lowest border-t border-outline-variant/10 w-auto flex flex-col md:flex-row justify-between items-center px-margin-desktop py-gutter z-30 transition-colors">
+<div class="font-body-md text-body-md text-on-surface-variant mb-4 md:mb-0">© 2026 Anubhav Maurya. Neural-Optimized Portfolio.</div>
+<div class="flex gap-6">
+<a class="font-body-md text-body-md text-primary hover:text-acc-blue transition-colors opacity-80 hover:opacity-100" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-body-md text-body-md text-primary hover:text-acc-blue transition-colors opacity-80 hover:opacity-100" href="https://github.com/MauryaAnubhav" target="_blank" rel="noopener">GitHub</a>
+</div>
+</footer>
+
+
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-low/95 backdrop-blur-lg border-t border-outline-variant/40 flex justify-around items-center h-16 z-50"><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="index.html"><span class="material-symbols-outlined">home</span><span class="text-[10px] font-bold uppercase">Home</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="projects.html"><span class="material-symbols-outlined">terminal</span><span class="text-[10px] font-bold uppercase">Projects</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="skills.html"><span class="material-symbols-outlined">database</span><span class="text-[10px] font-bold uppercase">Skills</span></a><a class="flex flex-col items-center gap-1 text-primary" href="experience.html"><span class="material-symbols-outlined">work</span><span class="text-[10px] font-bold uppercase">Exp</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="feedback.html"><span class="material-symbols-outlined">mail</span><span class="text-[10px] font-bold uppercase">Feedback</span></a></nav>
+</body></html>

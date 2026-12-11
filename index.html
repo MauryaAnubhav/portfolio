@@ -1,0 +1,304 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Anubhav Maurya | AI Data Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#18181b",
+                        "secondary-container": "#27272e",
+                        "on-error": "#450a0a",
+                        "tertiary-container": "#431407",
+                        "surface-container-low": "#141418",
+                        "surface-container": "#18181d",
+                        "on-primary-fixed-variant": "#9a3412",
+                        "primary": "#f97316",
+                        "surface-variant": "#2a2a32",
+                        "on-secondary": "#18181b",
+                        "secondary-fixed": "#f4f4f5",
+                        "outline": "#7a7a83",
+                        "outline-variant": "#27272e",
+                        "on-tertiary": "#09090b",
+                        "secondary-fixed-dim": "#d4d4d8",
+                        "on-secondary-container": "#f4f4f5",
+                        "primary-container": "#ea580c",
+                        "on-tertiary-fixed-variant": "#9a3412",
+                        "on-primary-container": "#fff7ed",
+                        "tertiary-fixed": "#ffedd5",
+                        "surface-bright": "#32323b",
+                        "surface-container-highest": "#2a2a32",
+                        "primary-fixed-dim": "#fdba74",
+                        "tertiary-fixed-dim": "#fb923c",
+                        "surface-dim": "#09090b",
+                        "inverse-surface": "#f4f4f5",
+                        "inverse-primary": "#ea580c",
+                        "surface": "#0f0f12",
+                        "on-surface": "#f4f4f5",
+                        "surface-container-lowest": "#09090b",
+                        "secondary": "#d4d4d8",
+                        "on-secondary-fixed": "#09090b",
+                        "on-primary-fixed": "#431407",
+                        "on-primary": "#09090b",
+                        "on-background": "#f4f4f5",
+                        "error": "#f87171",
+                        "surface-container-high": "#202026",
+                        "primary-fixed": "#ffedd5",
+                        "on-tertiary-container": "#fdba74",
+                        "on-error-container": "#fee2e2",
+                        "inverse-on-surface": "#18181d",
+                        "background": "#0f0f12",
+                        "surface-tint": "#f97316",
+                        "on-secondary-fixed-variant": "#3f3f46",
+                        "error-container": "#450a0a",
+                        "tertiary": "#fb923c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "unit": "4px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .glass-panel {
+            background: rgba(24, 24, 29, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glow-blue {
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+        }
+        .sql-cursor {
+            display: inline-block;
+            width: 8px;
+            height: 18px;
+            background-color: #f97316;
+            animation: blink 1s infinite;
+            vertical-align: middle;
+            margin-left: 4px;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .cyber-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+
+<meta name="description" content="Portfolio of Anubhav Maurya, AI Data Engineer. Projects in data engineering, machine learning and cloud, plus internships and a feedback form.">
+<meta name="theme-color" content="#0f0f12">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-surface-container-lowest cyber-grid text-on-surface transition-colors duration-300">
+<!-- TopNavBar -->
+<nav class="flex justify-between items-center px-4 md:px-margin-desktop w-full h-16 fixed top-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<div class="font-display-lg text-[20px] md:text-[24px] font-bold text-on-surface">Anubhav Maurya</div>
+<div class="hidden md:flex gap-8">
+<a class="font-body-md text-primary border-b-2 border-primary pb-1" href="index.html">Home</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="projects.html">Projects</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="skills.html">Skills</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="experience.html">Experience</a>
+</div>
+<div class="flex items-center gap-2 md:gap-4">
+<!-- Theme Toggle Button -->
+<a class="hidden sm:inline-flex items-center gap-1.5 font-label-sm text-on-surface-variant hover:text-primary border border-outline-variant hover:border-primary/50 bg-surface-container/60 px-3 py-1.5 rounded-lg transition-colors" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<span class="hidden sm:inline font-label-sm text-tertiary bg-tertiary/10 px-3 py-1 rounded-full border border-tertiary/20">SYSTEM_ONLINE: V2.4.0</span>
+<a class="bg-primary text-on-primary px-3 md:px-6 py-2 rounded-lg font-label-sm hover:scale-95 transition-transform" href="feedback.html">Quick Feedback</a>
+</div>
+</nav>
+<!-- SideNavBar (Desktop Only) -->
+<aside class="fixed left-0 top-16 h-[calc(100vh-4rem)] flex flex-col py-8 z-40 bg-surface-container border-r border-outline-variant w-64 hidden lg:flex">
+<div class="px-6 mb-8">
+<div class="w-16 h-16 rounded-xl overflow-hidden mb-4 border border-primary/20 bg-surface-container-high">
+<img alt="Anubhav Maurya" class="w-full h-full object-cover" src="assets/img/portrait.webp">
+</div>
+<div class="font-headline-md text-primary">Anubhav Maurya</div>
+<div class="font-label-sm text-on-surface-variant">AI Data Engineer</div>
+</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-4 text-primary font-bold border-l-4 border-primary pl-5 py-3 transition-all" href="index.html">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm">Home</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant pl-6 py-3 hover:text-on-surface hover:bg-surface-container-high transition-all" href="projects.html">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-sm">Projects</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant pl-6 py-3 hover:text-on-surface hover:bg-surface-container-high transition-all" href="skills.html">
+<span class="material-symbols-outlined">database</span>
+<span class="font-label-sm">Skills</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant pl-6 py-3 hover:text-on-surface hover:bg-surface-container-high transition-all" href="experience.html">
+<span class="material-symbols-outlined">work</span>
+<span class="font-label-sm">Experience</span>
+</a>
+</div>
+<div class="mt-auto px-6 pb-16">
+<a class="w-full py-3 bg-secondary-container text-on-secondary-container rounded-lg font-label-sm flex items-center justify-center gap-2 hover:brightness-105 transition-all" href="projects.html">
+<span class="material-symbols-outlined">code</span>
+                SELECT * FROM projects
+            </a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 px-margin-mobile md:px-margin-desktop pb-20 transition-all">
+<div class="max-w-container-max mx-auto">
+<!-- Hero Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Identity Card -->
+<div class="md:col-span-8 glass-panel rounded-xl p-8 flex flex-col justify-between overflow-hidden relative group border border-outline-variant/30">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-primary">psychology</span>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="h-2 w-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-tertiary tracking-widest uppercase">System Core / Active</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">
+                            AI Data Engineer | <span class="text-primary">Transforming Data into Solutions</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                            Architecting intelligent pipelines and neural frameworks. Focused on the convergence of civic innovation through <strong class="text-secondary">Samadhan Setu</strong> and deep technical rigor in Data Engineering.
+                        </p>
+</div>
+<div class="mt-10 flex flex-wrap gap-4">
+<a class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-sm flex items-center gap-2 hover:scale-105 transition-transform shadow-lg shadow-primary/20" href="projects.html">
+<span class="material-symbols-outlined">folder_open</span>
+                            Explore Repositories
+                        </a>
+<a class="border border-outline-variant text-on-surface px-8 py-3 rounded-lg font-label-sm flex items-center gap-2 hover:bg-surface-variant transition-all" href="https://github.com/MauryaAnubhav" target="_blank" rel="noopener">
+<span class="material-symbols-outlined">terminal</span>
+                            View GitHub
+                        </a>
+</div>
+</div>
+<!-- Portrait Card -->
+<div class="md:col-span-4 glass-panel rounded-xl overflow-hidden relative group h-full min-h-[300px] border border-outline-variant/30">
+<img alt="Anubhav Maurya" class="w-full h-full object-cover transition-all duration-700" src="assets/img/portrait.webp">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="bg-surface-container/90 backdrop-blur-md border border-primary/20 px-4 py-2 rounded-lg flex items-center justify-between shadow-xl">
+<span class="font-label-sm text-primary">STATUS: ONLINE</span>
+<span class="material-symbols-outlined text-primary" data-weight="fill">verified</span>
+</div>
+</div>
+</div>
+<!-- Interactive SQL Console -->
+<div class="md:col-span-12 lg:col-span-6 glass-panel rounded-xl p-6 border-l-4 border-tertiary">
+<div class="flex items-center justify-between mb-4 border-b border-outline-variant pb-2">
+<div class="flex gap-2">
+<div class="w-3 h-3 rounded-full bg-error/40"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/40"></div>
+<div class="w-3 h-3 rounded-full bg-tertiary/40"></div>
+</div>
+<span class="font-label-sm text-on-surface-variant/50">Query Engine v1.0</span>
+</div>
+<div class="bg-surface-container-lowest rounded p-4 font-mono text-tertiary text-sm min-h-[140px] leading-relaxed border border-outline-variant/30">
+<div class="mb-2 text-on-surface-variant/60">-- Initializing skills search...</div>
+<div class="text-on-surface">
+<span class="text-secondary">SELECT</span> * <span class="text-secondary">FROM</span> skills 
+                            <br>
+<span class="text-secondary">WHERE</span> proficiency = <span class="text-primary">&#39;Expert&#39;</span>;
+                            <span class="sql-cursor"></span>
+</div>
+<div class="mt-4 text-on-surface-variant/60">
+                            &gt; [Data Engineering, AI Architecture, Pipeline Optimization, Neural Logic]
+                        </div>
+</div>
+</div>
+<!-- Metrics & Intersections -->
+<div class="md:col-span-6 lg:col-span-3 glass-panel rounded-xl p-6 flex flex-col justify-between border border-outline-variant/30 hover:border-primary/50 transition-colors">
+<div>
+<div class="font-label-sm text-on-surface-variant mb-1 uppercase tracking-tighter">Repositories</div>
+<div class="font-display-lg text-primary text-4xl">04</div>
+</div>
+<div class="mt-4 pt-4 border-t border-outline-variant/30">
+<div class="font-label-sm text-on-surface-variant mb-1 uppercase tracking-tighter">Followers</div>
+<div class="font-display-lg text-secondary text-4xl">00</div>
+</div>
+</div>
+<div class="md:col-span-6 lg:col-span-3 glass-panel rounded-xl p-6 bg-gradient-to-br from-surface-container-high to-surface-container overflow-hidden relative group border border-outline-variant/30">
+<div class="absolute -right-4 -bottom-4 opacity-10 group-hover:rotate-12 transition-transform duration-500">
+<span class="material-symbols-outlined text-[100px] text-secondary">gavel</span>
+</div>
+<h3 class="font-headline-md text-on-surface mb-4">Intersections</h3>
+<p class="font-label-sm text-on-surface-variant leading-relaxed">
+                        Synthesizing the future at the nexus of <span class="text-tertiary font-bold">Data Systems</span>, <span class="text-primary font-bold">AI Ethics</span>, and <span class="text-secondary font-bold">Constitutional Law</span>.
+                    </p>
+<div class="mt-4 flex gap-2">
+<span class="px-2 py-1 bg-surface-variant rounded text-[10px] text-on-surface-variant border border-outline-variant">LAW-TECH</span>
+<span class="px-2 py-1 bg-surface-variant rounded text-[10px] text-on-surface-variant border border-outline-variant">CIVIC-AI</span>
+</div>
+</div>
+</div>
+<!-- Experience Teaser -->
+<section class="mt-16">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline-md text-on-surface">Neural Architecture &amp; Milestones</h2>
+<div class="h-px flex-grow mx-4 md:mx-8 bg-gradient-to-r from-outline-variant to-transparent"></div>
+</div>
+<div id="project-teasers" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full lg:ml-64 lg:w-auto py-8 md:py-12 px-4 md:px-margin-desktop flex flex-col md:flex-row justify-between items-center border-t border-outline-variant bg-surface-container-lowest mt-20 transition-all">
+<div class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="font-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="https://www.linkedin.com/in/anubhav-maurya-091962278" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="https://github.com/MauryaAnubhav" target="_blank" rel="noopener">GitHub</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary hover:underline transition-all" href="feedback.html">Contact</a>
+<a class="font-label-sm text-tertiary hover:underline transition-all" href="feedback.html">System Status</a>
+</div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<div class="h-16 md:hidden" aria-hidden="true"></div>
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-low/95 backdrop-blur-lg border-t border-outline-variant/40 flex justify-around items-center h-16 z-50"><a class="flex flex-col items-center gap-1 text-primary" href="index.html"><span class="material-symbols-outlined">home</span><span class="text-[10px] font-bold uppercase">Home</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="projects.html"><span class="material-symbols-outlined">terminal</span><span class="text-[10px] font-bold uppercase">Projects</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="skills.html"><span class="material-symbols-outlined">database</span><span class="text-[10px] font-bold uppercase">Skills</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="experience.html"><span class="material-symbols-outlined">work</span><span class="text-[10px] font-bold uppercase">Exp</span></a><a class="flex flex-col items-center gap-1 text-on-surface-variant" href="feedback.html"><span class="material-symbols-outlined">mail</span><span class="text-[10px] font-bold uppercase">Feedback</span></a></nav>
+</body></html>
