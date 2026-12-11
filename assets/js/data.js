@@ -23,7 +23,7 @@ window.PROJECTS = [
     icon: "visibility",
     accent: "secondary",
     tech: ["Python", "OpenCV"],
-    repo: "",
+    repo: "https://github.com/MauryaAnubhav/conveyor-belt-defect-detection",
     demo: ""
   },
   {
@@ -33,7 +33,7 @@ window.PROJECTS = [
     icon: "router",
     accent: "tertiary",
     tech: ["Python", "Kafka"],
-    repo: "",
+    repo: "https://github.com/MauryaAnubhav/Industrial-IoT-Sensor-Pipeline",
     demo: ""
   },
   {

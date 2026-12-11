@@ -13,6 +13,6 @@ window.SITE = {
      Until you set a key, the form opens the visitor's email app instead. */
   feedback: {
     endpoint: "https://api.web3forms.com/submit",
-    accessKey: ""
+    accessKey: "bd64b0e3-527f-454d-8231-71b7ae0dfba6"
   }
 };
